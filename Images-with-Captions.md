@@ -22,4 +22,4 @@ And here is a similar example, *with* a popover:
 </figure>
 ````
 
-To see the full code in action, go to this [example code page](https://msu-anthropology.github.io/indian-country-ss19/wiki/figure-code.html).
+To see the full code in action, go to this [example code page](https://msu-anthropology.github.io/indian-country-ss20/wiki/figure-code.html).
