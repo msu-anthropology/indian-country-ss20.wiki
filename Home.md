@@ -1,10 +1,6 @@
 ## Download a Text Editor
 
-For PC and Mac (preferred): [Atom](https://atom.io)
-
-For PC: [Notepad++](https://notepad-plus-plus.org/download/v7.6.3.html)
-
-For Mac: [TextWrangler](https://itunes.apple.com/us/app/textwrangler/id404010395)
+For PC and Mac: [Atom](https://atom.io)
 
 ----
 # Introduction to this Wiki Guide
