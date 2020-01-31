@@ -1,7 +1,5 @@
 ## Download a Text Editor
 
-For PC and Mac: [Atom](https://atom.io)
-
 For PC and Mac (highly preferred): [Atom](https://atom.io)
 
 For PC: [Notepad++](https://notepad-plus-plus.org/downloads/)
