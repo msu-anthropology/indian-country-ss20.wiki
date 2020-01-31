@@ -2,6 +2,12 @@
 
 For PC and Mac: [Atom](https://atom.io)
 
+For PC and Mac (highly preferred): [Atom](https://atom.io)
+
+For PC: [Notepad++](https://notepad-plus-plus.org/downloads/)
+
+For Mac: [TextWrangler](https://apps.apple.com/us/app/textwrangler/id404010395)
+
 ----
 # Introduction to this Wiki Guide
 
