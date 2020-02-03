@@ -21,8 +21,9 @@
 3. Make changes to your site folder.
 4. Fetch any changes since working (coordinating with your partner is helpful!).
 5. Pull those changes.
-6. Commit your changes and create a commit message.
-7. Push your changes.
+6. Stage your saved changes
+7. Commit your changes and create a commit message.
+8. Push your changes.
 
 ### End your day, or push your work to your forked repo on the cloud:
 
