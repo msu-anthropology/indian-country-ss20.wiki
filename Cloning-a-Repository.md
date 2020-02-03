@@ -30,6 +30,6 @@ This may open up a window that asks for permission to launch a program. Grant th
 
 ![](https://github.com/msu-anthropology/indian-country-ss19/blob/master/wiki/clone-location.png)
 
-This will launch your GitHub desktop application and will ask you where you will like to save the repo. As I said in class, it is best to keep all your cloned repos in a single folder titled GitHub. You can see here that my GitHub folder is inside my Documents folder.
+This will launch your GitHub desktop application and will ask you where you will like to save the repo. It is best to keep all your cloned repos in a single folder titled GitHub. You can see here that my GitHub folder is inside my Documents folder.
 
 After accepting the location, your clone is now on your computer. You will notice that the application shows the active branch at the top of the window. Please simply leave this setting alone and do not change between branches. This will make things easier for you for the duration of this project. If you do wish to understand how branch changes on a cloned repo work, please come and see me in LEADR.
