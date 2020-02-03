@@ -9,8 +9,17 @@
 	* Set the origin to msu-anthropology/indian-country-ss20, master branch
 1. If the system detects anything new, it will allow you to "Create pull request" after giving the request a title, otherwise it will tell you "There isn't anything to compare"
 1. If there was new content, complete the process of creating the pull request, "Merge pull request," and "Confirm merge." If you see a purple circle at the end of the process, everything has been completed successfully. If, at any point, the system tells you there is a conflict, then contact your graduate assistant (Zach Francis) for help with resolving the conflict.
-1. Once your own forked repo has been updated, open the GitHub application on your desktop. Confirm you are viewing the indian-country-ss20 repo in the application, then click "Fetch origin"
+1. Once your own forked repo has been updated, open the GitHub application on your desktop. Confirm you are viewing the indian-country-ss20 repo in the application, then click "Fetch origin".
 1. After fetching, your cloned repo on your own computer is up to date. Now you can work on your project.
+
+### Working on Your Project and Saving Changes in Atom
+1. Fetch any changes to your repository.
+2. Pull those changes.
+3. Make changes to your site folder.
+4. Fetch any changes since working (coordinating with your partner is helpful!).
+5. Pull those changes.
+6. Commit your changes and create a commit message.
+7. Push your changes.
 
 ### End your day, or push your work to your forked repo on the cloud:
 
