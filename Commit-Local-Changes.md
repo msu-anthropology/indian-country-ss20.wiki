@@ -1,4 +1,6 @@
-To commit local changes to your cloned repo, save the files in the text editor and then go to the GitHub application.
+To commit local changes to your cloned repo, save the files in the text editor, stage your changes and fill out a commit message. In Atom, all of these steps will be performed in the git tab, which can be opened by clicking the **git** button located at the bottom right. 
+
+You may also commit local changes in the GitHub application.
 
 ![](https://github.com/msu-anthropology/indian-country-ss19/blob/master/wiki/selected-repo.png)
 
