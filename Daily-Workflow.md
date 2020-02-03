@@ -13,6 +13,9 @@
 1. After fetching, your cloned repo on your own computer is up to date. Now you can work on your project.
 
 ### Working on Your Project and Saving Changes in Atom
+
+![](https://github.com/msu-anthropology/indian-country-ss20/blob/master/wiki/github-workflow.png)
+
 1. Fetch any changes to your repository.
 2. Pull those changes.
 3. Make changes to your site folder.
